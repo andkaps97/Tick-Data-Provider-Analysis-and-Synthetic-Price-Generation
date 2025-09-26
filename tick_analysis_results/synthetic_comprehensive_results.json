@@ -1,0 +1,133 @@
+{
+  "configuration": {
+    "full_analysis": true,
+    "sample_size": 100000,
+    "timestamp": "2025-09-10T15:26:04.505328"
+  },
+  "provider_scores": {
+    "Provider_A": 0.7495596735868322,
+    "Provider_B": 0.7898207151680514,
+    "Provider_C": 0.750170383967448
+  },
+  "synthetic_results": {
+    "total_score": 0.8238520580190986,
+    "dimension_scores": {
+      "data_quality": {
+        "raw_score": 0.9968631675886483,
+        "weighted_score": 0.2990589502765945
+      },
+      "latency_performance": {
+        "raw_score": 0.7460448358125247,
+        "weighted_score": 0.18651120895313117
+      },
+      "microstructure": {
+        "raw_score": 0.8865656201359084,
+        "weighted_score": 0.1773131240271817
+      },
+      "reliability": {
+        "raw_score": 0.6072041169009894,
+        "weighted_score": 0.09108061753514841
+      },
+      "coverage": {
+        "raw_score": 0.6262501274757416,
+        "weighted_score": 0.04383750892330192
+      },
+      "cost_benefit": {
+        "raw_score": 0.8683549434580271,
+        "weighted_score": 0.026050648303740813
+      }
+    }
+  },
+  "detailed_metrics": {
+    "provider_id": "Synthetic",
+    "total_records": 53922071,
+    "dimensions": {
+      "data_quality": {
+        "tick_completeness": 1.0,
+        "price_continuity_score": 1.0,
+        "spread_consistency": 0.9999999999999999,
+        "negative_spread_incidents": 0,
+        "zero_price_frequency": 0,
+        "timestamp_duplicates": 563815,
+        "price_quality_score": 1.0,
+        "timestamp_accuracy_score": 0.9895438919621614,
+        "overall_score": 0.9968631675886483
+      },
+      "latency_performance": {
+        "mean_latency_us": 35260.16482299057,
+        "median_latency_us": 2149.0,
+        "p50_latency_us": 2149.0,
+        "p95_latency_us": 132154.0,
+        "p99_latency_us": 638169.599999994,
+        "latency_std": 789768.6051791452,
+        "latency_stability": 0.04273810333050481,
+        "tick_rate_consistency": 1,
+        "dead_time_score": 0.9786276198479098,
+        "peak_hour_score": 0.9628136200716846,
+        "overall_score": 0.7460448358125247
+      },
+      "microstructure": {
+        "effective_spread_mean_bps": 0.009999999999999998,
+        "effective_spread_std_bps": 1.6022338168134958e-21,
+        "price_impact": 3.983117150381484e-07,
+        "volatility_clustering": 0.24790780985620484,
+        "return_skewness": 340.0530248063491,
+        "return_kurtosis": 1455897.7404012077,
+        "fat_tail_score": 1,
+        "jump_frequency": 0.0,
+        "order_flow_balance": 0.0061975471909225185,
+        "overall_score": 0.8865656201359084
+      },
+      "reliability": {
+        "gap_rate": 0.004674746264845799,
+        "significant_gaps": "252072",
+        "overnight_gaps": "0",
+        "consistency_score": 0.4344261631217726,
+        "error_rate": 1.0,
+        "session_transitions": 124218,
+        "overall_score": 0.6072041169009894
+      },
+      "coverage": {
+        "trading_hours_coverage": 0.0,
+        "extended_hours_coverage": 1.0,
+        "weekday_coverage": 1.2,
+        "hour_coverage": 1.0,
+        "data_density": 1731.601509312781,
+        "density_score": 0.9750008498382776,
+        "total_time_span_hours": 782.4004947261111,
+        "overall_score": 0.6262501274757416
+      },
+      "cost_benefit": {
+        "total_ticks": 53922071,
+        "usable_ratio": 1.0,
+        "mean_spread_pips": 0.009999999999999998,
+        "spread_efficiency": 0.9990009990009991,
+        "total_data_gb": 1.6070029437541962,
+        "processing_efficiency": 0.7393159703070442,
+        "quality_adjusted_value": 0.8231991758850472,
+        "overall_score": 0.8683549434580271
+      }
+    }
+  },
+  "statistics": {
+    "total_events": 53929401,
+    "synthetic_prices_generated": 53922071,
+    "fill_rate": 0.9998640815610024,
+    "processing_time": 235.35170102119446,
+    "events_per_second": 229143.87602043897
+  },
+  "improvements": {
+    "vs_Provider_A": {
+      "absolute": 0.07429238443226638,
+      "percentage": 9.911470300524384
+    },
+    "vs_Provider_B": {
+      "absolute": 0.03403134285104714,
+      "percentage": 4.308742756108421
+    },
+    "vs_Provider_C": {
+      "absolute": 0.0736816740516506,
+      "percentage": 9.821991860298215
+    }
+  }
+}

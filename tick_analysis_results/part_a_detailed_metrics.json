@@ -1,0 +1,281 @@
+{
+  "Provider_A": {
+    "total_score": 0.7495596735868322,
+    "dimension_scores": {
+      "data_quality": {
+        "score": 0.7588462405808976,
+        "metrics": {
+          "tick_completeness": 1.0,
+          "price_continuity_score": 1.0,
+          "spread_consistency": 0.3653860888308048,
+          "negative_spread_incidents": 0,
+          "zero_price_frequency": 0,
+          "timestamp_duplicates": 32,
+          "price_quality_score": 0.8730772177661611,
+          "timestamp_accuracy_score": 0.9999984227506391
+        },
+        "raw_score": 0.7588462405808976,
+        "weighted_score": 0.22765387217426925
+      },
+      "latency_performance": {
+        "score": 0.7360683467537844,
+        "metrics": {
+          "mean_latency_us": 138817.6513904144,
+          "median_latency_us": 9551.0,
+          "p50_latency_us": 9551.0,
+          "p95_latency_us": 393240.0,
+          "p99_latency_us": 1406481.5099999942,
+          "latency_std": 87691140.11115694,
+          "latency_stability": 0.0015805273613556184,
+          "tick_rate_consistency": 1,
+          "dead_time_score": 0.9426928596537819,
+          "peak_hour_score": 1
+        },
+        "raw_score": 0.7360683467537844,
+        "weighted_score": 0.1840170866884461
+      },
+      "microstructure": {
+        "score": 0.7672036089632925,
+        "metrics": {
+          "effective_spread_mean_bps": 0.5249332163999794,
+          "effective_spread_std_bps": 0.33261059355368133,
+          "price_impact": 7.518131635236566e-06,
+          "volatility_clustering": 0.010488506014891912,
+          "return_skewness": -1.3916125778884274,
+          "return_kurtosis": 634.8674404334967,
+          "fat_tail_score": 1,
+          "jump_frequency": 0.0,
+          "order_flow_balance": 0.012019822872504747
+        },
+        "raw_score": 0.7672036089632925,
+        "weighted_score": 0.15344072179265852
+      },
+      "reliability": {
+        "score": 0.8638803036398465,
+        "metrics": {
+          "gap_rate": 0.01672919474910003,
+          "consistency_score": 0.4755971157454545,
+          "error_rate": 0.0,
+          "session_transitions": 47292
+        },
+        "raw_score": 0.8638803036398465,
+        "weighted_score": 0.12958204554597696
+      },
+      "coverage": {
+        "score": 0.53112712088904,
+        "metrics": {
+          "trading_hours_coverage": 0.0,
+          "extended_hours_coverage": 1.0,
+          "weekday_coverage": 1.2,
+          "hour_coverage": 0.9583333333333334,
+          "data_density": 654.6784446595676,
+          "density_score": 0.36862525037137817,
+          "total_time_span_hours": 782.3332497644444
+        },
+        "raw_score": 0.53112712088904,
+        "weighted_score": 0.0371788984622328
+      },
+      "cost_benefit": {
+        "score": 0.5895682974416179,
+        "metrics": {
+          "total_ticks": 20288485,
+          "usable_ratio": 1.0,
+          "mean_spread_pips": 0.5249332163999794,
+          "spread_efficiency": 0.9501247936108491,
+          "total_data_gb": 0.6046439707279205,
+          "processing_efficiency": 0.4187295177629981,
+          "quality_adjusted_value": 0.279665082227929
+        },
+        "raw_score": 0.5895682974416179,
+        "weighted_score": 0.017687048923248537
+      }
+    },
+    "raw_metrics": {}
+  },
+  "Provider_B": {
+    "total_score": 0.7898207151680514,
+    "dimension_scores": {
+      "data_quality": {
+        "score": 0.8821433613653811,
+        "metrics": {
+          "tick_completeness": 1.0,
+          "price_continuity_score": 1.0,
+          "spread_consistency": 0.7093417731712969,
+          "negative_spread_incidents": 0,
+          "zero_price_frequency": 0,
+          "timestamp_duplicates": 553861,
+          "price_quality_score": 0.9418683546342593,
+          "timestamp_accuracy_score": 0.975311625200961
+        },
+        "raw_score": 0.8821433613653811,
+        "weighted_score": 0.2646430084096143
+      },
+      "latency_performance": {
+        "score": 0.7285425208743326,
+        "metrics": {
+          "mean_latency_us": 125541.12295931012,
+          "median_latency_us": 5908.0,
+          "p50_latency_us": 5908.0,
+          "p95_latency_us": 367589.0,
+          "p99_latency_us": 1337464.210000001,
+          "latency_std": 83475279.52538674,
+          "latency_stability": 0.0015016733326982457,
+          "tick_rate_consistency": 1,
+          "dead_time_score": 0.9462034993188934,
+          "peak_hour_score": 0.9664649108457386
+        },
+        "raw_score": 0.7285425208743326,
+        "weighted_score": 0.18213563021858314
+      },
+      "microstructure": {
+        "score": 0.7933926394260056,
+        "metrics": {
+          "effective_spread_mean_bps": 1.5938953877780677,
+          "effective_spread_std_bps": 0.4571615030479173,
+          "price_impact": 6.149095103387543e-06,
+          "volatility_clustering": 0.10106295215511887,
+          "return_skewness": 0.0062104566370794695,
+          "return_kurtosis": 931.3689927798739,
+          "fat_tail_score": 1,
+          "jump_frequency": 0.0,
+          "order_flow_balance": 0.0004943808762348152
+        },
+        "raw_score": 0.7933926394260056,
+        "weighted_score": 0.15867852788520112
+      },
+      "reliability": {
+        "score": 0.8653600477360001,
+        "metrics": {
+          "gap_rate": 0.015699819203640174,
+          "consistency_score": 0.4802807585090271,
+          "error_rate": 0.0,
+          "session_transitions": 51698
+        },
+        "raw_score": 0.8653600477360001,
+        "weighted_score": 0.1298040071604
+      },
+      "coverage": {
+        "score": 0.5369352473845984,
+        "metrics": {
+          "trading_hours_coverage": 0.0,
+          "extended_hours_coverage": 1.0,
+          "weekday_coverage": 1.2,
+          "hour_coverage": 0.9583333333333334,
+          "data_density": 723.4466623669784,
+          "density_score": 0.4073460936751005,
+          "total_time_span_hours": 782.3332210441667
+        },
+        "raw_score": 0.5369352473845984,
+        "weighted_score": 0.037585467316921896
+      },
+      "cost_benefit": {
+        "score": 0.5658024725777003,
+        "metrics": {
+          "total_ticks": 22434081,
+          "usable_ratio": 1.0,
+          "mean_spread_pips": 1.5938953877780677,
+          "spread_efficiency": 0.8625228765253218,
+          "total_data_gb": 0.66858771443367,
+          "processing_efficiency": 0.44337812407735944,
+          "quality_adjusted_value": 0.29259961581454597
+        },
+        "raw_score": 0.5658024725777003,
+        "weighted_score": 0.01697407417733101
+      }
+    },
+    "raw_metrics": {}
+  },
+  "Provider_C": {
+    "total_score": 0.750170383967448,
+    "dimension_scores": {
+      "data_quality": {
+        "score": 0.8341355493992479,
+        "metrics": {
+          "tick_completeness": 1.0,
+          "price_continuity_score": 1.0,
+          "spread_consistency": 0.5635146036822316,
+          "negative_spread_incidents": 0,
+          "zero_price_frequency": 0,
+          "timestamp_duplicates": 0,
+          "price_quality_score": 0.9127029207364464,
+          "timestamp_accuracy_score": 1.0
+        },
+        "raw_score": 0.8341355493992479,
+        "weighted_score": 0.25024066481977436
+      },
+      "latency_performance": {
+        "score": 0.6755068323132494,
+        "metrics": {
+          "mean_latency_us": 276862.8819274065,
+          "median_latency_us": 41053.0,
+          "p50_latency_us": 41053.0,
+          "p95_latency_us": 801994.5499999989,
+          "p99_latency_us": 2115617.3899999913,
+          "latency_std": 123073899.79319845,
+          "latency_stability": 0.002244516984922031,
+          "tick_rate_consistency": 0.8229309376606772,
+          "dead_time_score": 0.8768518746073986,
+          "peak_hour_score": 1
+        },
+        "raw_score": 0.6755068323132494,
+        "weighted_score": 0.16887670807831234
+      },
+      "microstructure": {
+        "score": 0.7706600876748539,
+        "metrics": {
+          "effective_spread_mean_bps": 0.7440407514494161,
+          "effective_spread_std_bps": 0.32366572728140763,
+          "price_impact": 7.542508127157261e-06,
+          "volatility_clustering": 0.011533197691935955,
+          "return_skewness": -3.571172736674943,
+          "return_kurtosis": 1373.3515114633349,
+          "fat_tail_score": 1,
+          "jump_frequency": 0.0,
+          "order_flow_balance": 0.0013837514233034942
+        },
+        "raw_score": 0.7706600876748539,
+        "weighted_score": 0.1541320175349708
+      },
+      "reliability": {
+        "score": 0.8521437728873474,
+        "metrics": {
+          "gap_rate": 0.03484442906533576,
+          "consistency_score": 0.45039021522051126,
+          "error_rate": 0.0,
+          "session_transitions": 22769
+        },
+        "raw_score": 0.8521437728873474,
+        "weighted_score": 0.12782156593310212
+      },
+      "coverage": {
+        "score": 0.5077472700424556,
+        "metrics": {
+          "trading_hours_coverage": 0.0,
+          "extended_hours_coverage": 1.0,
+          "weekday_coverage": 1.2,
+          "hour_coverage": 1.0,
+          "data_density": 328.5276773026741,
+          "density_score": 0.1849818002830372,
+          "total_time_span_hours": 782.3322145258334
+        },
+        "raw_score": 0.5077472700424556,
+        "weighted_score": 0.03554230890297189
+      },
+      "cost_benefit": {
+        "score": 0.45190395661054256,
+        "metrics": {
+          "total_ticks": 10172531,
+          "usable_ratio": 1.0,
+          "mean_spread_pips": 0.7440407514494161,
+          "spread_efficiency": 0.9307485173723824,
+          "total_data_gb": 0.3031650483608246,
+          "processing_efficiency": 0.26534849887196527,
+          "quality_adjusted_value": 0.0
+        },
+        "raw_score": 0.45190395661054256,
+        "weighted_score": 0.013557118698316276
+      }
+    },
+    "raw_metrics": {}
+  }
+}

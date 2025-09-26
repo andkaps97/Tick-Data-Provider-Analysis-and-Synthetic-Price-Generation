@@ -1,0 +1,53 @@
+{
+  "dimension_weights": {
+    "data_quality": 0.3,
+    "latency_performance": 0.25,
+    "microstructure": 0.2,
+    "reliability": 0.15,
+    "coverage": 0.07,
+    "cost_benefit": 0.03
+  },
+  "metric_weights": {
+    "data_quality": {
+      "tick_completeness": 0.15,
+      "price_continuity_score": 0.15,
+      "spread_consistency": 0.15,
+      "negative_spread_incidents": 0.1,
+      "zero_price_frequency": 0.1,
+      "timestamp_duplicates": 0.1,
+      "price_quality_score": 0.15,
+      "timestamp_accuracy_score": 0.1
+    },
+    "latency_performance": {
+      "latency_stability": 0.25,
+      "tick_rate_consistency": 0.25,
+      "dead_time_score": 0.25,
+      "peak_hour_score": 0.25
+    },
+    "microstructure": {
+      "effective_spread_consistency": 0.2,
+      "price_impact": 0.2,
+      "volatility_clustering": 0.15,
+      "fat_tail_score": 0.15,
+      "jump_frequency": 0.15,
+      "order_flow_balance": 0.15
+    },
+    "reliability": {
+      "gap_rate": 0.3,
+      "consistency_score": 0.3,
+      "error_rate": 0.25,
+      "overnight_gaps": 0.15
+    },
+    "coverage": {
+      "trading_hours_coverage": 0.4,
+      "extended_hours_coverage": 0.2,
+      "weekday_coverage": 0.2,
+      "density_score": 0.2
+    },
+    "cost_benefit": {
+      "spread_efficiency": 0.4,
+      "processing_efficiency": 0.35,
+      "quality_adjusted_value": 0.25
+    }
+  }
+}
